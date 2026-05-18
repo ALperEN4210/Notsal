@@ -1,0 +1,293 @@
+  1.DERS                     
+
+#print
+print("Alper ARSLAN")
+
+#print komudu
+print("Alper\nArslan")
+
+#integer
+print(15+30)
+
+#değisken
+firstnumber=30
+secondnumber=15
+print(firstnumber+secondnumber)
+
+#çarpma
+firstnumber=75
+secondnumber=145
+print(firstnumber*secondnumber)
+
+#bölme
+firstnumber=100
+secondnumber=10
+print(firstnumber/secondnumber)
+
+#string değişken 
+firstword="phayton\neğtimi\n"
+secondword="beş hafta \nsürecek"
+print(firstword+secondword)
+
+#listeler
+alisverislistem=['elma','yoğurt','karpuz',3]
+alisverislistem.append("kavun")
+alisverislistem.remove("elma")
+print(alisverislistem)
+
+#sözlükler
+sozluk={"istanbul":34,"muğla":48}
+print(sozluk["muğla"])
+
+#matematik kütüphanesi
+print(4+21*5+40) 
+
+#yashesaplama
+alininyasi=45
+ahmetinyasi=35
+print(alininyasi*ahmetinyasi*10)
+
+#puan
+altin=2500
+yiyecek=3000
+para=3
+puan=(altin*5)+(yiyecek*2)+(para*1000)
+print(puan)
+
+#upper(büyük)
+isim="recep'
+print(isim.upper())
+
+#lower(küçük)
+isim="RECEP"
+print(isim.lower())
+
+#swapcase (küçükleri büyük büyükleri küçük yazar)
+isim="ALperEN"
+print(isim.swapcase())
+
+#replace(yerdeğistirme)
+sehir="tohat"
+print(sehir.replace('h','k'))
+
+
+
+
+                 2.DERS                       
+
+#replace yer değiştirme v2
+ülke="Türkiya"
+print(ülke.replace('a','e'))
+
+#indaxe göre sıralama
+alisverislistem=['elma','armut','çilek',3]
+print(alisverislistem[0:3])
+
+#liste toplama
+sehirler=["ankara","bodrum","sanliurfa"]
+sayilar=[4,5,16]
+sevdiklerim=sehirler+sayilar
+print(sevdiklerim)
+
+#liste çarpma
+sehirler=["ankara","bodrum","sanliurfa"]
+carp=sehirler*2
+print(carp)
+
+#pop metodu
+sinif=["arda","akif","kerem","nisa","öykü"]
+sinif.pop(3)
+print(sinif)
+
+#split
+sarki="elbet bir gün buluşacağız"
+kelime=sarki.split()
+print(kelime)
+
+#reverse
+tatilplanim=["deniz","havuz","seyhat","güneş"]
+tatilplanim.reverse()
+print(tatilplanim)
+
+#reversev2
+sayilar=[1,2,3,4,5,6,7]
+sayilar.reverse()
+print(sayilar)
+
+#remove
+sehirler=["ankara","adana","bartın"]
+sehirler.remove("bartın")
+print(sehirler)
+
+#not hesapla
+notlar={"ahmet":90,"neva":70,"ilker":50}
+notlar["selim"]=70
+notlar["beste"]=75
+print(notlar)
+
+#fonksiyonlar
+def ilkfonksiyon();
+       print("merhaba bu benim ilk fonksiyonum")
+ilkfonksiyon()
+
+#fonksiyonlar
+def ilkfonksiyon();
+       print("merhaba bu benim ilk fonksiyonum\n"*5)
+ilkfonksiyon()
+
+#verigirişi
+isim=input("lütfen isminizi giriniz:")
+print(isim)
+
+#fonksiyon toplama
+def Toplama():
+    ilksayi=int(input("1.sayıyı yaz:"))
+    ikincisayi=int(input("2.sayıyı yaz:"))
+    topla=int(ilksayi+ikincisayi)
+    print("Toplam",topla)
+Toplama()
+
+
+
+                  3.DERS                        
+
+#fonksiyon toplama
+def Toplama():
+    ilksayi=int(input("1.sayıyı yaz:"))
+    ikincisayi=int(input("2.sayıyı yaz:"))
+    topla=int(ilksayi+ikincisayi)
+    print("Toplam",topla)
+Toplama()
+
+#alan hesaplama
+def alan_hesapla():
+       pi=3.14
+       r=float(input("Yarıçap giriniz:"))
+       alan=r*r*pi
+       print(alan)
+alan_hesapla()
+
+#dogumgünükutla
+def merhaba_yazilim(isim):
+      print("Merhaba",isim)
+      print("Merhaba",isim)
+      print("Merhaba",isim)
+
+merhaba_yazilim("Yazılım")
+merhaba_yazilim("Yazılım")
+merhaba_yazilim("Yazılım")
+
+
+#kosullu ifade
+yas=int(input("yaşınızı giriniz"))
+if yas>13
+    print("Instagrama girebilirsiniz.")
+else:
+    print("instagrama giremezsiniz.")
+
+
+#kosullu ifade ehliyet örneği 
+yas=int(input("yaşınızı giriniz"))
+if yas>=18:
+    print("ehliyet alabilirsiniz:")
+else:
+    priint("ehliyet yaşınızı bekleyiniz:")
+
+#gmail basic arayüz 
+print("Gmail'e Hoş Geldiniz")
+kullaniciadi=input("kullanıcı adı giriniz")
+sifre=int(input("Şifre Girin:")
+
+if kullaniciadi=="alperarslan" and sifre==12345:
+       print("hesaba giriş yapıldı.")
+else:
+       print("hatalı giriş yaptınız.")
+
+
+#meyve oyunu
+print("haydi sizinle bir oyun oynayalım")
+meyve=input("bir meyve söyler misin?\n")
+
+if meyve=="elma"
+     print("çık")
+elif meyve == "armut:
+     print("çıkma")
+elif meyve=="portakal":
+     print("portakal nerdem çıktı")
+elif meyve=="şeftali":
+     print("şeftali severim aslında")
+else:
+     print("bu meyveyle ilgili bilgim yok")
+
+#ceza sorgulama
+while True:
+     anahtarlar=input("yediğiniz cezaları öğrenmek için 'cezalarım' yazınız")
+      if anahtar=="cezalarım":
+          print("cezanızı öğrenmek için hızınızı ve hız sınırını yazın.")
+    hiz=int(input("radara girilen hız"))
+    hızsınırı=int(input("yoldaki hız sınırını giriniz "))
+  ceza=((hızsınırı/10*3)+hızsınırı)
+ 
+if hiz>=ceza:
+   print("2000 tl ceza yediniz")
+    break
+if hiz<ceza
+    print("ceza yemediniz")
+    break 
+
+
+                    4.DERS                                      
+
+#ortalama hesapla
+not1 =int(input("1.notunuzu giriniz"))
+not2 =int(input("2.notunuzu giriniz"))
+not3=int(input("3.notunuzu giriniz"))
+ortalama=(not1+not2+not3/3)
+
+if (ortalama>=50):{
+         print("geçti")
+}
+else:{
+        print("kaldı")
+}
+
+
+#döngüler
+for x in range(1,100)
+      print("erken kalk, kahvaltı yap")
+      print("kahvaltı yap, genç kal")
+      print ("işe erken gel")
+      print("erken kalkmak güzeldir")
+
+#kartal
+import.turtle
+ekran=turtle.Screen()
+ekran.setup(400,400)
+
+ekran.gpic("kus.jpg")
+
+hareket_et=10
+
+def ileri():
+     turtle.foward(harket_et)
+
+def geri():
+     turtle.foward(hareket_et)
+
+def sol():
+   turtle.left(hareket_et)
+
+def sağ():
+     turtle.right(hareket_et)
+
+ekran.onkey(ileri."up")
+ekran.onkey(geri, "down")
+ekran.onkey(sol, "left")
+ekran.onkey(sağ, "right")
+ekran.listen()
+
+
+
+
+                  5.DERS                        
+
